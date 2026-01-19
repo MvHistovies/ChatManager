@@ -1,0 +1,33 @@
+name: ChatManager
+version: 1.2.0
+main: org.larune.chatmanager.ChatManagerPlugin
+api-version: "1.20"
+author: MrHistories
+depend: [Vault]
+
+commands:
+  chatmanager:
+    description: ChatManager admin komutlari
+    usage: /chatmanager reload
+    permission: chatmanager.admin
+
+permissions:
+  chatmanager.admin:
+    description: ChatManager admin yetkisi
+    default: op
+
+  chatmanager.cooldown.vip:
+    description: VIP cooldown suresi uygula
+    default: false
+
+  chatmanager.cooldown.bypass:
+    description: Cooldown engelini atlar
+    default: op
+
+  chatmanager.filters.bypass:
+    description: Kufur/reklam/caps filtresini atlar
+    default: op
+
+  chatmanager.mentioncooldown.bypass:
+    description: Mention cooldown engelini atlar
+    default: op
