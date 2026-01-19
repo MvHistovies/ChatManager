@@ -1,8 +1,0 @@
-org\larune\chatmanager\listener\ChatListener$LastMessage.class
-org\larune\chatmanager\listener\ChatListener.class
-org\larune\chatmanager\logging\discord\DiscordWebhookClient.class
-org\larune\chatmanager\command\ChatManagerCommand.class
-org\larune\chatmanager\storage\BadWordsStore.class
-org\larune\chatmanager\ChatManagerPlugin.class
-org\larune\chatmanager\storage\FirstJoinStore.class
-org\larune\chatmanager\logging\ChatLogger.class
